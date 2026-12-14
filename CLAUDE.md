@@ -27,13 +27,12 @@ Un soldatino si muove avanti/indietro/su/giù in una fascia di terreno, salta, s
 - Ogni fotogramma: `FX.begin` → disegno del mondo → `FX.compose` (luci + bagliori) → `FX.post` (tinta, vignettatura) → HUD.
 - La grafica sta solo nelle funzioni `draw`/`render`: modificandola non si tocca il comportamento del gioco.
 
-
 ## App installabile (PWA)
 - Regole comuni alle quattro app di Nemesi Web in `~/Documents/work/apps/CLAUDE.md`. Qui: cache `nemesi-metalgear-N` in `sw.js`, `id` del manifest `"/metalGear/"`.
 
 ## Regole di lavoro
-- Versioni e novità nel `LEGGIMI.md`.
+- Versioni e novità nella sezione «Versioni» del `LEGGIMI.md`, la più recente in cima.
 - Dopo modifiche e prima del commit: `for f in js/*.js; do node --check $f; done` e una prova nel browser.
 
 ## In sospeso
-- "Metal Gear" è un marchio registrato Konami e il gioco è online con questo nome (GitHub Pages): conviene rinominarlo.
+- "Metal Gear" è un marchio registrato Konami e il gioco è online con questo nome (GitHub Pages, Portfolio di Nemesi Web, `name` del manifest «Metal Gear: Operazione Omega»): conviene rinominarlo. Se cambia il nome, aggiornare anche il lavoro nel Portfolio di nemesiWeb.
