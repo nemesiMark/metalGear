@@ -33,9 +33,7 @@ Un soldatino si muove avanti/indietro/su/giù in una fascia di terreno, salta, s
 
 ## Regole di lavoro
 - Versioni e novità nel `LEGGIMI.md`.
-- Commit e push automatici a fine lavoro (regola generale) e con «g».
-- «g» = commit e push su GitHub (prima: `node --check` su tutti i file in `js/`).
-- Dopo modifiche: `for f in js/*.js; do node --check $f; done` e una prova nel browser.
+- Dopo modifiche e prima del commit: `for f in js/*.js; do node --check $f; done` e una prova nel browser.
 
 ## In sospeso
 - "Metal Gear" è un marchio registrato Konami e il gioco è online con questo nome (GitHub Pages): conviene rinominarlo.
